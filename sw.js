@@ -1,4 +1,4 @@
-const CACHE='delivery-master-v5';
+const CACHE='delivery-master-v6';
 const FILES=['./','./index.html','./manifest.webmanifest'];
 
 self.addEventListener('install',event=>{
