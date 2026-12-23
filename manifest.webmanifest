@@ -1,0 +1,9 @@
+{
+  "name": "배송의달인 배달!",
+  "short_name": "배송의달인",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f5fa",
+  "theme_color": "#10264f",
+  "lang": "ko"
+}
